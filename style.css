@@ -1,0 +1,187 @@
+/* Base reset and theme */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f7f4f0;
+  --card: #ffffff;
+  --accent: #d26a32;
+  --accent-soft: rgba(210, 106, 50, 0.1);
+  --text-main: #2f2721;
+  --text-muted: #7a7068;
+  --border-soft: #e2d5c7;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 32px;
+  background-color: #fff;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.brand h1 {
+  font-size: 1.6rem;
+  letter-spacing: 0.03em;
+}
+
+.brand p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #2bbf5b;
+  box-shadow: 0 0 0 4px rgba(43, 191, 91, 0.25);
+}
+
+/* Main layout */
+.main {
+  max-width: 1100px;
+  margin: 24px auto 32px;
+  padding: 0 16px;
+}
+
+.intro h2 {
+  font-size: 1.4rem;
+  margin-bottom: 4px;
+}
+
+.intro p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+/* Menu grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.menu-card {
+  background-color: var(--card);
+  border-radius: 14px;
+  padding: 16px 18px 14px;
+  border: 1px solid var(--border-soft);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.06);
+  border-color: var(--accent-soft);
+}
+
+.menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.menu-header h3 {
+  font-size: 1.05rem;
+}
+
+.time-badge {
+  font-size: 0.8rem;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.description {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 4px 0 10px;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2px;
+}
+
+.tag {
+  font-size: 0.8rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: #f3ebe4;
+  color: #7e4a2b;
+}
+
+.price {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* Note */
+.note {
+  margin-top: 18px;
+}
+
+.note p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 14px 16px 20px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-soft);
+  background-color: #fff;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .brand h1 {
+    font-size: 1.4rem;
+  }
+
+  .main {
+    margin-top: 16px;
+  }
+}
